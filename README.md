@@ -4,13 +4,14 @@
 
 **A pirate-themed, Mario-style 2D platformer for desktop: world map, three levels, coins, stomping, particles and a full set of menus.**
 
+### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html)
+
 Python · pygame · Tiled (CSV level layers) · single-player, offline
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pygame](https://img.shields.io/badge/pygame-2.6-2C8E3C)
 ![Tiled](https://img.shields.io/badge/Tiled-level%20editor-1E90FF)
 ![Desktop](https://img.shields.io/badge/Desktop-local%20app-555555)
-![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -27,20 +28,13 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
 
 ---
 
-<!-- fw-sale:start -->
-## Reach & Availability
-
-| | |
-|---|---|
-| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying 2D Mario](https://futurewatch.co/contact?type=product&ref=2d-mario) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
-<!-- fw-sale:end -->
-
 ## Product at a Glance
 
 | | |
 |---|---|
 | **What it is** | A single-player side-scrolling platformer with a world map |
-| **Platform** | Desktop (Python and pygame); runs locally, no network |
+| **Platform** | Desktop (Python and pygame), with a browser demo |
+| **Origin** | Started from a public tutorial and was extended with a presentation pass |
 | **Content** | 3 playable levels; map nodes 4 to 6 are locked placeholders |
 | **Gameplay** | Run, jump, collect coins, stomp patrolling enemies, reach the goal flag |
 | **Presentation** | Title screen, HUD, parallax backdrop, particles, pause menu, result and game-over screens |
@@ -106,12 +100,12 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status & Scope
+## Scope
 
 - **Real:** the playable game, three levels, scoring, menus and effects shown above.
 - **Rule-based:** enemy behaviour is scripted patrol. There is no AI or machine learning.
 - **Placeholder:** map nodes 4 to 6 are locked and have no level.
-- **Not included:** saves (progress lasts for the session), settings menu, online or multiplayer features, a web build.
+- **Not included:** saves (progress lasts for the session), settings menu, online or multiplayer features.
 - Runs locally on a desktop; it must be started from its code directory because assets load by relative path.
 
 ## Documentation

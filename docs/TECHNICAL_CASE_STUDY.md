@@ -47,4 +47,4 @@ A capture script runs the real game in-process with a dummy video and audio driv
 
 ## 7. Limits
 
-Desktop only, no web build. Assets load with relative paths, so the game must be started from its code directory. Three playable levels; no saves; no settings menu.
+The desktop build is the primary one; a browser build serves as the web demo. Assets load with relative paths, so the game must be started from its code directory. Three playable levels; no saves; no settings menu.
