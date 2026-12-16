@@ -23,4 +23,4 @@ The game is single-player and offline. It collects no personal data, has no acco
 
 ## Third-party assets
 
-The game uses artwork, a pixel font and audio that were not created for this showcase and may come from third parties. Their licences are not confirmed here, so the assets are not redistributed. Appearances in screenshots are for demonstration only. See [RIGHTS.md](../RIGHTS.md).
+The game uses artwork, a pixel font and audio that were not created for this showcase and may come from third parties. Their licences are not confirmed here, so the assets are not redistributed. Appearances in screenshots are for illustration only. See [RIGHTS.md](../RIGHTS.md).

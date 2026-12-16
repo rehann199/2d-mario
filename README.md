@@ -4,7 +4,7 @@
 
 **A pirate-themed, Mario-style 2D platformer for desktop: world map, three levels, coins, stomping, particles and a full set of menus.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html)
 
 Python · pygame · Tiled (CSV level layers) · single-player, offline
 
@@ -20,7 +20,7 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
     <td><img src="assets/screenshots/2d-mario-level-complete.webp" width="300" alt="Level complete card with coin, stomp and time rows, score and stars" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 <img src="assets/2d-mario-gameplay.gif" width="480" alt="Short looping gameplay clip: running, collecting coins, stomping an enemy and reaching the goal" />
 
@@ -33,7 +33,7 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
 | | |
 |---|---|
 | **What it is** | A single-player side-scrolling platformer with a world map |
-| **Platform** | Desktop (Python and pygame), with a browser demo |
+| **Platform** | Desktop (Python and pygame), with a browser build |
 | **Origin** | Started from a public tutorial and was extended with a presentation pass |
 | **Content** | 3 playable levels; map nodes 4 to 6 are locked placeholders |
 | **Gameplay** | Run, jump, collect coins, stomp patrolling enemies, reach the goal flag |
